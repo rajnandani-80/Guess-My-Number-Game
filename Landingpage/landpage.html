@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESS MY NUMBER</title>
+    <link rel="stylesheet" href="landpage.css">
+</head>
+<body>
+    <div class="welcome">
+        <div class="head">
+        <h1 class="heading">Welcome to the Number Guessing Game!</h1>
+        </div>
+        <div class="content">
+        <p>Dive into the excitement of guessing numbers and challenge your intuition. 
+            The game is simple yet <br>  addictive, offering endless fun for everyone. 
+            Can you guess the correct number? Let's find out!
+        </p>
+        </div>
+        <button id="playnow">Play Now</button>
+    </div>
+
+    <script>
+        let btn=document.querySelector("button");
+        btn.addEventListener("click",()=>{
+            window.location.href="../Game/guessno.html";
+        })
+    </script>
+</body>
+</html>

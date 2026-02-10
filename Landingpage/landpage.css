@@ -1,0 +1,34 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #040647;
+    color: white;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;  
+    align-items: center;       
+    height: 100vh;            
+}
+
+.welcome{
+    text-align: center;
+    max-width: 800px;
+}
+
+.head{
+    margin-bottom: 20px;
+}
+button{
+    padding: 10px;
+    width: 200px;
+    margin-top: 50px;
+    font-size: 20px;
+    background-color:#1948a6;
+    color: white;
+    font-weight: 500;
+    border: 2px solid #03befc;
+    border-radius: 5%;
+}

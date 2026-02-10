@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESS MY NUMBER</title>
+    <link rel="stylesheet" href="guessno.css">
+</head>
+<body>
+    <main>
+        
+        <p id="heading"><i>Guess My Number</i></p>
+        <p>Guess a Random Number</p>
+        <img src="questionmark.png">
+        <div class="container">
+            <div class="fixrange">
+                <input value="1" class="btn startingbtn" >
+                <input value="100" class="btn endingbtn" >
+                <button class="targetbtn btn" >New Target </button>
+            </div>
+            <p id="comment">Please guess a number, enter it, and press Guess:</p>
+            <div class="guess">
+                <input placeholder="Enter Number" class="enterbtn btn" >
+                <button class="guessbtn btn" class="guessbtn">Guess </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="guess.js"></script>
+</body>
+</html>
